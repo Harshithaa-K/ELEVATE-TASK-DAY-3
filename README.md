@@ -64,8 +64,15 @@ Accessible at: http://localhost:8080
 
 attached screenshots
 
+<img width="1366" height="768" alt="docker-list" src="https://github.com/user-attachments/assets/628e42dd-af97-4425-8800-b514b67ad559" />
 
 
+<img width="1366" height="768" alt="terraform-init -apply" src="https://github.com/user-attachments/assets/4cbdf11e-0bef-4f85-97de-29f3a88aebe0" />
+
+<img width="1366" height="768" alt="terraform-state-list" src="https://github.com/user-attachments/assets/ec44155e-3fb5-42c0-8a90-fcdb99665d46" />
+
+
+<img width="1366" height="768" alt="terraform-destroy" src="https://github.com/user-attachments/assets/9d84e054-7b0b-43a4-b311-be76a3024f46" />
 
 
 =======
