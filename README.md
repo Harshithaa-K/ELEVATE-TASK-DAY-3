@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #Infrastructure as code with Terraform
 
 #Objective
@@ -67,3 +68,6 @@ attached screenshots
 
 
 
+=======
+# ELEVATE-TASK-DAY-3
+>>>>>>> 5f96497ac26ba2040b6cadd17b6424ee9001a814
