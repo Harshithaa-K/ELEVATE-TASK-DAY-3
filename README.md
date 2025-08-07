@@ -74,6 +74,8 @@ attached screenshots
 
 <img width="1366" height="768" alt="terraform-destroy" src="https://github.com/user-attachments/assets/9d84e054-7b0b-43a4-b311-be76a3024f46" />
 
+<img width="1362" height="684" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/41a6e816-7300-4225-8a16-24f2a8938c2d" />
+
 
 =======
 # ELEVATE-TASK-DAY-3
